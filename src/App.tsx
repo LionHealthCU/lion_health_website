@@ -5,6 +5,7 @@ import { Home } from './pages/Home';
 import Projects from './pages/Projects';
 import { People } from './pages/People';
 import { Magazine } from './pages/Magazine';
+import { RegeneronVisit } from './pages/articles/regeneron';
 
 const ScrollToTop: React.FC = () => {
   const { pathname } = useLocation();
@@ -30,6 +31,9 @@ const AppContent: React.FC = () => {
 					<Route path="/projects" element={<Projects />} />
 					<Route path="/people" element={<People />} />
 					<Route path="/magazine" element={<Magazine />} />
+
+					<Route path="/magazine" element={<Magazine />}/>
+  					<Route path="/magazine/regeneron" element={<RegeneronVisit />}/>
 				</Routes>
 			</Layout>
 		</>

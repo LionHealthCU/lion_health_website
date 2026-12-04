@@ -1,5 +1,28 @@
 import React from 'react';
 import { PageHero } from '../components/PageHero';
+import { ArticleCard } from '../components/ArticleCard';
+
+
+const articles = [
+  {
+    id: 1,
+    image: '/assets/IMG_3390.jpeg',
+    title: 'Beyond the Classroom: LionHealth Visits Regeneron',
+    byline: "LionHealth members explore biotechnology research, industry careers, and early professional opportunities at Regeneron's Tarrytown campus.",
+    author: 'Heera Santhosh, Editor in Chief',
+    date: 'December 2, 2026',
+    link: '/magazine/regeneron'
+  },
+  {
+    id: 2,
+    image: '/images/article2.jpg',
+    title: "Engineering to Heal: Meet LionHealth’s Co-Presidents, Rosie Moon and Harjaisal Brar",
+    byline: "At Columbia’s first project-based biomedical engineering club, innovation begins with people.",
+    author: 'Heera Santhosh, Editor in Chief',
+    date: 'December 2, 2026',
+    link: '/magazine/CoPresidents-Interview'
+  }
+];
 
 export const Magazine: React.FC = () => {
   return (
@@ -51,47 +74,32 @@ export const Magazine: React.FC = () => {
             </div>
           </div>
 
-          {/* Coming Soon Section */}
+          {/* Articles Section */}
           <div style={{
             marginBottom: 'var(--space-16)',
             textAlign: 'center'
           }}>
-            <h2 style={{ 
+            <h2 style={{
               marginBottom: 'var(--space-8)',
               fontWeight: 'var(--weight-bold)',
               fontSize: '3rem',
               color: 'var(--navy)'
             }}>
-              Coming Soon
+              Articles
             </h2>
-            <div style={{
-              width: '100%',
-              height: '600px',
-              backgroundColor: '#f8f9fa',
-              border: '3px dashed #dee2e6',
-              borderRadius: 'var(--radius-xl)',
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              margin: '0 auto'
-            }}>
-              <div>
-                <div style={{
-                  fontSize: '2.5rem',
-                  color: 'var(--teal)',
-                  fontWeight: 'var(--weight-bold)',
-                  marginBottom: 'var(--space-4)'
-                }}>
-                  The Mane Frame
-                </div>
-                <div style={{ 
-                  fontSize: '1.3rem', 
-                  color: 'var(--navy)', 
-                  opacity: 0.7
-                }}>
-                  First issue launching soon
-                </div>
-              </div>
+
+            <div className="article-list">
+              {articles.map((article) => (
+                <ArticleCard
+                  key={article.id}
+                  image={article.image}
+                  title={article.title}
+                  byline={article.byline}
+                  author={article.author}
+                  date={article.date}
+                  link={article.link}
+                />
+              ))}
             </div>
           </div>
 
