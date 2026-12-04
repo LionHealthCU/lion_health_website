@@ -3,15 +3,9 @@ import React from 'react';
 export const RegeneronVisit: React.FC = () => {
   return (
     <div className="page">
-      <article style={{
-        maxWidth: '850px',
-        margin: '0 auto',
-        padding: 'var(--space-12) var(--space-6)'
-      }}>
+      <article className="magazine-article">
 
-            <header style={{
-        marginBottom: '2rem'
-        }}>
+            <div className="article-header">
 
         {/* Publication and Category */}
         <p style={{
@@ -88,7 +82,7 @@ export const RegeneronVisit: React.FC = () => {
             </time>
         </div>
 
-        </header>
+        </div>
 
         <hr style={{
         border: 'none',

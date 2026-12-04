@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 
 interface ArticleCardProps {
-  image: string;
+  image: string | string[];
   title: string;
   byline: string;
   author: string;
@@ -21,11 +21,19 @@ export const ArticleCard: React.FC<ArticleCardProps> = ({
   return (
     <Link to={link} className="article-card">
 
+      <div className="article-images">
+  {Array.isArray(image) ? (
+    image.map((src, index) => (
       <img
-        src={image}
-        alt={title}
-        className="article-image"
+        key={index}
+        src={src}
+        alt={`${title} - Photo ${index + 1}`}
       />
+    ))
+  ) : (
+    <img src={image} alt={title} />
+  )}
+</div>
 
       <div className="article-content">
 

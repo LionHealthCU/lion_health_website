@@ -15,12 +15,12 @@ const articles = [
   },
   {
     id: 2,
-    image: '/images/article2.jpg',
+    image: ['/assets/headshots/Rosie.JPG', '/assets/headshots/Harjaisal.jpg'],
     title: "Engineering to Heal: Meet LionHealth’s Co-Presidents, Rosie Moon and Harjaisal Brar",
     byline: "At Columbia’s first project-based biomedical engineering club, innovation begins with people.",
     author: 'Heera Santhosh, Editor in Chief',
     date: 'December 2, 2026',
-    link: '/magazine/CoPresidents-Interview'
+    link: '/magazine/interview'
   }
 ];
 
